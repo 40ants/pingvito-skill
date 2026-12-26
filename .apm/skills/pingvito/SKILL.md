@@ -1,6 +1,6 @@
 ---
 name: pingvito
-description: Send a concise MAX completion notification after an assistant operation lasting five minutes or more, or ask the user a MAX button-choice question and read their answer through Pingvito. Questions must also go through MAX when more than five minutes have elapsed since autonomous work began.
+description: Send a concise MAX completion notification after an assistant operation lasting five minutes or more, or ask the user a MAX button-choice question and read their answer through Pingvito. Questions must also go through MAX when more than five minutes have elapsed since autonomous work began. Also use this skill when the user asks to set up Pingvito or to save, update, or renew its authentication token: show the command that runs this skill's scripts/configure.py and have the token entered at its hidden prompt.
 ---
 
 # Pingvito
